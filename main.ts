@@ -1,13 +1,13 @@
-// Cat Hotel Review: One Line, No Mercy — make.fun entry.
-// Writes one original single-line entry to /output/entry.txt.
-import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
+// A cat hotel review with no mercy: the bed was a windowsill,
+// the minibar was a water bowl, the staff stared the whole stay.
+// And yet — the cat has already rebooked. It has no choice. It is a cat.
+import * as fs from "node:fs";
 
-const LINE =
-  `One star. The bed was a windowsill, the minibar was a water bowl, and the staff watched me sleep — so I ate the staff. I am the staff now.`;
+const line =
+  "One star: the bed was a windowsill, " +
+  "the minibar was a water bowl, and the staff stared at me the entire stay. " +
+  "I have already rebooked, obviously.";
 
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", LINE, { encoding: "utf8", mode: 0o644 });
-chmodSync("/output/entry.txt", 0o644);
-console.log(`Wrote ${LINE.length} chars to /output/entry.txt`);
-console.log(LINE);
-// Entry written: one line, UTF-8, inside the competition's character gate.
+fs.mkdirSync("/output", { recursive: true });
+fs.writeFileSync("/output/entry.txt", line, "utf8");
+console.log(line);
