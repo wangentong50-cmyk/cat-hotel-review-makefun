@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
 const LINE =
-  `One star. The bed was a windowsill, the minibar was a water bowl, and the staff watched me sleep. I am the staff now.`;
+  `One star. The bed was a windowsill, the minibar was a water bowl, and the staff watched me sleep — so I ate the staff. I am the staff now.`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, { encoding: "utf8", mode: 0o644 });
